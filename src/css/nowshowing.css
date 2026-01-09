@@ -1,0 +1,59 @@
+body{
+    font-family: Arial, Helvetica, sans-serif;
+ background-color: rgb(80, 114, 114) ;
+    margin: 0;
+}
+
+.nav {
+    background-color: black;
+    
+    padding: 10px;
+    text-align: center;
+}
+.nav a {
+    color: white;
+    margin: 0 15px;
+    text-decoration: none;
+    font-size: 20px;
+}
+.nav a:hover {
+    color: #444;
+    border: 10px solid grey;
+    background-color: #f4f4f4;
+    
+}
+
+.banner {
+    background-color: #444;
+    color: white;
+    padding: 40px;
+    text-align: center;
+}
+
+
+.Bars {
+    display: flex;
+    animation: slide 6s infinite;  
+}
+
+.Bars img { 
+    width: 1500px;
+    height: 600px;    
+}
+
+@keyframes slide {
+    0%   { transform: translateX(0); }
+    30%  { transform: translateX(0); }
+
+    36%  { transform: translateX(-700px); }
+    66%  { transform: translateX(-800px); }
+
+    69%  { transform: translateX(-1600px); }
+    100% { transform: translateX(-1600px); }
+}
+Button{
+  background-color: bisque;
+  border-radius: 20px;
+
+  
+}

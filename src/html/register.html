@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Register</title>
+        <link rel="stylesheet" href="css/style.css" />
+    </head>
+    <body>
+        <form action="post">
+            <h1>Register</h1>
+            <label for="contact">Phone Number</label><br />
+            <input
+                type="contact"
+                id="contact"
+                placeholder="Mobile number"
+            /><br /><br />
+            <label for="email">Email</label><br />
+            <input type="email" id="Email" placeholder="Email" /><br /><br />
+
+            <label for="date">Day of birth: </label>
+            <select name="month" id="month">
+                <option value="january">january</option>
+                <option value="feburary">feburary</option>
+                <option value="march">march</option>
+                <option value="april">april</option>
+                <option value="may">may</option>
+                <option value="june">june</option>
+                <option value="july">july</option>
+                <option value="august">august</option>
+                <option value="september">september</option>
+                <option value="octuber">octuber</option>
+                <option value="November">November</option>
+                <option value="December">December</option>
+            </select>
+            <label for="day">Day: </label>
+            <select id="day">
+                <script>
+                    for (let i = 1; i <= 31; i++) {
+                        document.write("<option>" + i + "</option>");
+                    }
+                </script>
+            </select>
+            <label for="year">year</label>
+            <select name="year" id="year">
+                <script>
+                    for (let y = 1960; y <= 2027; y++) {
+                        document.write("<option>" + y + "</option>");
+                    }
+                </script></select
+            ><br /><br />
+
+            <label for="name">First Name: </label><br />
+            <input
+                type="text"
+                name="txtname"
+                id="name"
+                placeholder="First name"
+            /><br /><br />
+            <label for="name">last Name: </label><br />
+            <input
+                type="text"
+                name="txtname"
+                id="name"
+                placeholder="Last Name"
+            /><br /><br />
+            <label for="Email">Email: </label><br />
+            <input
+                type="email"
+                name="txtemail"
+                id="email"
+                placeholder="Email"
+            /><br /><br />
+            <label for="Email">Rewrite Email: </label><br />
+            <input
+                type="email"
+                name="txtemail"
+                id="email"
+                placeholder="rewrite Email"
+            /><br /><br />
+            <label for="Password">Password: </label><br />
+            <input
+                type="password"
+                name="txtpassword"
+                id="password"
+                placeholder="password"
+            /><br /><br />
+            <input type="checkbox" checked />Agree teams and conditions<br /><br />
+            <input
+                type="submit"
+                value="Sign IN"
+                style="background-color: blue; color: white; padding: 10px 20px"
+                style="text-align: center"
+            /><br />
+        </form>
+    </body>
+</html>
