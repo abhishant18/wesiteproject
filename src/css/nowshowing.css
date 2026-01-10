@@ -29,31 +29,75 @@ body{
     padding: 40px;
     text-align: center;
 }
-
-
-.Bars {
-    display: flex;
-    animation: slide 6s infinite;  
-}
-
-.Bars img { 
-    width: 1500px;
-    height: 600px;    
-}
-
-@keyframes slide {
-    0%   { transform: translateX(0); }
-    30%  { transform: translateX(0); }
-
-    36%  { transform: translateX(-700px); }
-    66%  { transform: translateX(-800px); }
-
-    69%  { transform: translateX(-1600px); }
-    100% { transform: translateX(-1600px); }
-}
 Button{
   background-color: bisque;
   border-radius: 20px;
 
   
+}
+
+@media (max-width: 900px) {
+
+   
+    .nav a {
+        font-size: 16px;
+        margin: 0 8px;
+    }
+
+   
+    table, tr, td {
+        display: block;
+        width: 100%;
+        text-align: center;
+    }
+
+    td {
+        padding: 10px;
+    }
+
+ 
+    img {
+        max-width: 100%;
+        height: auto;
+    }
+
+   
+    button {
+        margin: 6px;
+    }
+}
+
+
+@media (max-width: 500px) {
+
+    .nav a {
+        display: block;
+        margin: 10px 0;
+        font-size: 15px;
+    }
+
+   
+    select {
+        width: 90%;
+        margin: 10px 0;
+    }
+
+ 
+    h1 {
+        font-size: 22px;
+    }
+
+    h2 {
+        font-size: 18px;
+    }
+
+    p {
+        font-size: 14px;
+        padding: 8px;
+    }
+    button {
+        width: 80%;
+        display: block;
+        margin: 8px auto;
+    }
 }

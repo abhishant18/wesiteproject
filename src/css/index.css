@@ -55,5 +55,64 @@ Button{
   background-color: bisque;
   border-radius: 20px;
 
-  
 }
+@media (max-width: 900px) {
+
+    .nav a {
+        font-size: 16px;
+        margin: 0 8px;
+    }
+
+    
+    .Bars img {
+        width: 100%;
+        height: auto;
+    }
+
+    table, tr, td {
+        display: block;
+        width: 100%;
+        text-align: center;
+    }
+
+    td {
+        padding: 10px;
+    }
+
+    button {
+        margin: 5px;
+    }
+}
+@media (max-width: 500px) {
+    .nav a {
+        display: block;
+        margin: 10px 0;
+        font-size: 15px;
+    }
+    select {
+        width: 90%;
+        margin-bottom: 10px;
+    }
+    .Bars {
+        flex-direction: column;
+    }
+
+    .Bars img {
+        width: 100%;
+        height: auto;
+    }
+    h2 {
+        font-size: 18px;
+    }
+
+    p {
+        font-size: 14px;
+    }
+
+    button {
+        width: 80%;
+        margin: 6px auto;
+        display: block;
+    }
+}
+
